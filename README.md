@@ -1,9 +1,9 @@
 # 🟢 PROGRAMACIÓN DAW | 2026–2027
 
 <p align="center">
-  <img src="https://img.shields.io/badge/DAW-2026--2027-00FF41?style=for-the-badge&logo=dotnet&logoColor=black" alt="DAW 2026-2027">
-  <img src="https://img.shields.io/badge/LANGUAGE-C%23-00FF41?style=for-the-badge&logo=csharp&logoColor=black" alt="C Sharp">
-  <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-00FF41?style=for-the-badge" alt="In progress">
+  <img src="https://img.shields.io/badge/DAW-2026--2027-008F45?style=for-the-badge&logo=dotnet&logoColor=black" alt="DAW 2026-2027">
+  <img src="https://img.shields.io/badge/LANGUAGE-C%23-008F45?style=for-the-badge&logo=csharp&logoColor=black" alt="C Sharp">
+  <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-008F45?style=for-the-badge" alt="In progress">
 </p>
 
 Repositorio personal de aprendizaje correspondiente al módulo de **Programación** del ciclo formativo de **Desarrollo de Aplicaciones Web (DAW)**, curso 2026–2027.
